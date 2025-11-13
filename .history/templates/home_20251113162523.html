@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Home | Apex Microfinance</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='loan.css')}}">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='css/all.min.css')}}">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/css/intlTelInput.css"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/js/intlTelInput.min.js"></script>
+
+    </head>
+
+    <body class="main-body">
+        {% include 'header.html' %}
+        <div class="indent">
+        </div>
+        <div class="hero-section"></div>
+
+        <div class="below-hero">
+          
+            <div class="eligibility">
+                <div class="div-block">
+                <h2>Check Your Loan Eligibility</h2>
+
+                <div class="shapes">
+                    <div class="cylinder"></div>
+                    <div class="round"></div>
+                </div>
+                <p>It only takes a few seconds</p>
+
+                <div class="over-all">
+
+                    <form action="" class="eligibility-form" method="POST">
+
+                    <div class="phase-1">
+
+
+                        <h3 style="margin-top: 15px;">Personal Information</h3>
+                        <span class="error-msg"></span>
+                        <label class="level" for="name">Full Name&nbsp;<span>*</span></label>
+                        <input type="text" class="type-area" name="name" placeholder="&nbsp;Enter your full name" required>
+                        
+                   
+                        <label class="date-level" for="name">
+                            Date of Birth&nbsp;<span>*</span>
+                             <input type="date" class="date-area" name="dob" required>
+                        </label>
+                        <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Home | Apex Microfinance</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='loan.css')}}">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='css/all.min.css')}}">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/css/intlTelInput.css"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/js/intlTelInput.min.js"></script>
+
+    </head>
+
+    <body class="main-body">
+        {% include 'header.html' %}
+        <div class="indent">
+        </div>
+        <div class="hero-section"></div>
+
+        <div class="below-hero">
+          
+            <div class="eligibility">
+                <div class="div-block">
+                <h2>Check Your Loan Eligibility</h2>
+
+                <div class="shapes">
+                    <div class="cylinder"></div>
+                    <div class="round"></div>
+                </div>
+                <p>It only takes a few seconds</p>
+
+                <div class="over-all">
+
+                    <form action="" class="eligibility-form" method="POST">
+
+                    <div class="phase-1">
+
+
+                        <h3 style="margin-top: 15px;">Personal Information</h3>
+                        <span class="error-msg"></span>
+                        <label class="level" for="name">Full Name&nbsp;<span>*</span></label>
+                        <input type="text" class="type-area" name="name" placeholder="&nbsp;Enter your full name" required>
+                        
+                   
+                        <label class="date-level" for="name">
+                            Date of Birth&nbsp;<span>*</span>
+                             <input type="date" class="date-area" name="dob" required>
+                        </label>
+                    
+                       
+                      
+
+                         <label class="level" for="name">Nationality&nbsp;<span>*</span></label>
+                        <input type="text" class="type-area" name="nationality" required>
+                        <span class="error-msg"></span>
+
+                        <label class="level" for="name">Country of Residence&nbsp;<span>*</span></label>
+                        <input type="text" class="type-area" name="country" required>
+                        <span class="error-msg"></span>
+
+                        
+                        <label class="level" for="">Email address&nbsp;<span>*</span></label>
+                        <input type="email" name="email" class="type-area" placeholder="&nbsp;Enter your email address" required>
+                        <span class="error-msg"></span>
+
+                        
+                        <div class="phone-wrapper">
+                            <label class="level" for="phone">
+                                Phone Number
+                            <input type="tel" id="phone" name="phone" required>
+                            <span class="error-msg"></span>
+                            </label>
+                        </div>
+
+                        <div class="section">
+                            <h3>Loan Details</h3>
+                            <label class="level">
+                                
+                                Loan Type
+
+                                <select name="loan_type" id="select-type" required>
+                                <option value=""></option>
+                                <option value="PERSONAL">Personal</option>
+                                <option value="BUSINESS">Business</option>
+                                <option value="SME">SME</option>
+                                <option value="MORTAGE">Mortage</option>
+                                <option value="VEHICLE">Vehicle</option>
+                            </select>
+                            <span class="error-msg"></span>
+                            </label>
+
+                            <label class="level" for="name">Purpose of Loan &nbsp;<span>*</span></label>
+                        <input type="text-area" class="type-area" name="purpose" required>
+                        <span class="error-msg"></span>
+
+                        <label class="level" for="name">Amount Requested (USD)&nbsp;<span>*</span></label>
+                        <input type="number" class="type-area" name="amount" required>
+                        <span class="error-msg"></span>
+
+                        <label class="level" for="name">Loan Tenure (in months)&nbsp;<span>*</span></label>
+                        <input type="number" class="type-area" name="tenure" required>
+                        <span class="error-msg"></span>
+
+                        </div>
+
+                        <button type="button" onclick="nextphase()">Next</button>
+                    </div>
+
+                         <div  class="phase-2" id="hidden">
+            
+                        <div class="section">
+                            <h3>Income / Business Information</h3>
+                            <label class="levels">
+                                Employment Status
+
+                                 <select name="employment" id="select-type" required>
+                                    <option value=""></option>
+                                <option value="EMPLOYED">Employed</option>
+                                <option value="SELF-EMPLOYED">Self-Employed</option>
+                                <option value="UNEMPLOYED">Unemployed</option>
+                                <option value="RETIRED">Retired</option>
+                            </select>
+
+                            </label>
+                           
+
+                            <label class="levels">Monthly Income (USD)</label>
+                            <input type="number" class="type-area" name="income" required>
+
+                            <label class="levels">Business Name (if applicable)</label>
+                            <input type="text" class="type-area" name="business_name" required>
+
+                            <label class="levels">Years in Operation (if business)</label>
+                            <input type="number" class="type-area" name="years_in_operation" required>
+                            
+                        </div>
+
+                        <div class="section">
+                            <h3>Financial Background</h3>
+                            <label class="levels">
+                                Existing Loans?
+
+                                <select style="border: 2px solid rgba(218, 32, 32, 0.7);" name="existing_loans" id="" required>
+                                    <option value=""></option>
+                                <option value="">No</option>
+                                <option value="">Yes</option>
+                            </select>
+                            </label>
+                           
+
+                            <label class="levels">Bank Name</label>
+                            <input type="text" class="type-area" name="bank_name" required>
+                        </div>
+
+                    
+
+                    <div class="section">
+                        <div class="box-check">
+                            <label class="levels">
+                                <input class="tick" type="checkbox" required>
+                                I confirm that all information provided is true and accurate.
+                            </label><br>
+
+                            <label class="loop"><input class="tick" type="checkbox" required>
+                                 I consent to data verification and credit assessment.
+                            </label>
+                        </div>
+                        <button type="submit" href="">Submit Application</button>
+                        <a onclick="previousphase()">previous</a>
+    
+                </div>
+                    </div>
+
+                    </form>
+
+                </div>
+
+
+                <!--<div class="second-eligibility">
+                    <div class="div-block">
+                        <h2>Check Your Loan Eligibility</h2>
+
+                        <div class="shapes">
+                            <div class="cylinder"></div>
+                            <div class="round"></div>
+                        </div>
+                        <p>It only takes a few seconds</p>
+
+                        <form action="">
+                            <label class="fox" for="name">Name&nbsp;<span>*</span></label>
+                        <input type="text" class="type-area" name="name" placeholder="&nbsp;Enter your name" required>
+
+                        <label class="fox" for="">Email address&nbsp;<span>*</span></label>
+                        <input type="email" name="email" class="type-area" placeholder="&nbsp;Enter your email address" required>
+                        
+                         <label class="fox" for="">Email address&nbsp;<span>*</span></label>
+                        <input type="email" name="email" class="type-area" placeholder="&nbsp;Enter your email address" required>
+                        
+                            <button type="submit">submit</button>
+                        </form>
+
+                    </div>
+                </div>-->
+            </div>
+            </div>
+
+           <div class="why-apex"></div>
+        </div>
+        
+        <div class="second-block">
+            <div class="box block-4">
+                <div></div>
+                <img src="{{url_for('static', filename='images/unsplash-1.webp')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="box block-5">
+                <div></div>
+                <img src="{{url_for('static', filename='images/reading.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+            <div class="box block-6">
+                <div></div>
+                <img src="{{url_for('static', filename='images/unsplash-4.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+        </div>
+
+        <div class="third-block">
+            <div class="caps block-7">
+                <img src="{{url_for('static', filename='images/invest.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="caps block-8">
+                <img src="{{url_for('static', filename='images/dollar.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="caps block-9">
+                <img src="{{url_for('static', filename='images/shake.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+        </div>
+
+        <div class="fourth-block">
+            <div class="dogs block-10">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+
+            <div class="dogs block-11">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+
+            <div class="dogs block-12">
+                <img src="{{url_for('static', filename='images/bank.jpg')}}" alt="">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+        </div>
+
+        <div class="fifth-block">
+            <div class="not">
+                <img src="{{url_for('static', filename='images/chart.jpg')}}" alt="">
+                <div class="choose block-14">
+                    <a href="">Read More Stories</a>
+                </div>
+            </div>
+        </div>
+
+        {% include 'footer.html' %}
+        <script src="{{url_for('static', filename='loan.js')}}"></script>
+    </body>
+</html>
+                    
+                       
+                      
+
+                         <label class="level" for="name">Nationality&nbsp;<span>*</span></label>
+                        <input type="text" class="type-area" name="nationality" required>
+                        <span class="error-msg"></span>
+
+                        <label class="level" for="name">Country of Residence&nbsp;<span>*</span></label>
+                        <input type="text" class="type-area" name="country" required>
+                        <span class="error-msg"></span>
+
+                        
+                        <label class="level" for="">Email address&nbsp;<span>*</span></label>
+                        <input type="email" name="email" class="type-area" placeholder="&nbsp;Enter your email address" required>
+                        <span class="error-msg"></span>
+
+                        
+                        <div class="phone-wrapper">
+                            <label class="level" for="phone">
+                                Phone Number
+                            <input type="tel" id="phone" name="phone" required>
+                            <span class="error-msg"></span>
+                            </label>
+                        </div>
+
+                        <div class="section">
+                            <h3>Loan Details</h3>
+                            <label class="level">
+                                
+                                Loan Type
+
+                                <select name="loan_type" id="select-type" required>
+                                <option value=""></option>
+                                <option value="PERSONAL">Personal</option>
+                                <option value="BUSINESS">Business</option>
+                                <option value="SME">SME</option>
+                                <option value="MORTAGE">Mortage</option>
+                                <option value="VEHICLE">Vehicle</option>
+                            </select>
+                            <span class="error-msg"></span>
+                            </label>
+
+                            <label class="level" for="name">Purpose of Loan &nbsp;<span>*</span></label>
+                        <input type="text-area" class="type-area" name="purpose" required>
+                        <span class="error-msg"></span>
+
+                        <label class="level" for="name">Amount Requested (USD)&nbsp;<span>*</span></label>
+                        <input type="number" class="type-area" name="amount" required>
+                        <span class="error-msg"></span>
+
+                        <label class="level" for="name">Loan Tenure (in months)&nbsp;<span>*</span></label>
+                        <input type="number" class="type-area" name="tenure" required>
+                        <span class="error-msg"></span>
+
+                        </div>
+
+                        <button type="button" onclick="nextphase()">Next</button>
+                    </div>
+
+                         <div  class="phase-2" id="hidden">
+            
+                        <div class="section">
+                            <h3>Income / Business Information</h3>
+                            <label class="levels">
+                                Employment Status
+
+                                 <select name="employment" id="select-type" required>
+                                    <option value=""></option>
+                                <option value="EMPLOYED">Employed</option>
+                                <option value="SELF-EMPLOYED">Self-Employed</option>
+                                <option value="UNEMPLOYED">Unemployed</option>
+                                <option value="RETIRED">Retired</option>
+                            </select>
+
+                            </label>
+                           
+
+                            <label class="levels">Monthly Income (USD)</label>
+                            <input type="number" class="type-area" name="income" required>
+
+                            <label class="levels">Business Name (if applicable)</label>
+                            <input type="text" class="type-area" name="business_name" required>
+
+                            <label class="levels">Years in Operation (if business)</label>
+                            <input type="number" class="type-area" name="years_in_operation" required>
+                            
+                        </div>
+
+                        <div class="section">
+                            <h3>Financial Background</h3>
+                            <label class="levels">
+                                Existing Loans?
+
+                                <select style="border: 2px solid rgba(218, 32, 32, 0.7);" name="existing_loans" id="" required>
+                                    <option value=""></option>
+                                <option value="">No</option>
+                                <option value="">Yes</option>
+                            </select>
+                            </label>
+                           
+
+                            <label class="levels">Bank Name</label>
+                            <input type="text" class="type-area" name="bank_name" required>
+                        </div>
+
+                    
+
+                    <div class="section">
+                        <div class="box-check">
+                            <label class="levels">
+                                <input class="tick" type="checkbox" required>
+                                I confirm that all information provided is true and accurate.
+                            </label><br>
+
+                            <label class="loop"><input class="tick" type="checkbox" required>
+                                 I consent to data verification and credit assessment.
+                            </label>
+                        </div>
+                        <button type="submit" href="">Submit Application</button>
+                        <a onclick="previousphase()">previous</a>
+    
+                </div>
+                    </div>
+
+                    </form>
+
+                </div>
+
+
+                <!--<div class="second-eligibility">
+                    <div class="div-block">
+                        <h2>Check Your Loan Eligibility</h2>
+
+                        <div class="shapes">
+                            <div class="cylinder"></div>
+                            <div class="round"></div>
+                        </div>
+                        <p>It only takes a few seconds</p>
+
+                        <form action="">
+                            <label class="fox" for="name">Name&nbsp;<span>*</span></label>
+                        <input type="text" class="type-area" name="name" placeholder="&nbsp;Enter your name" required>
+
+                        <label class="fox" for="">Email address&nbsp;<span>*</span></label>
+                        <input type="email" name="email" class="type-area" placeholder="&nbsp;Enter your email address" required>
+                        
+                         <label class="fox" for="">Email address&nbsp;<span>*</span></label>
+                        <input type="email" name="email" class="type-area" placeholder="&nbsp;Enter your email address" required>
+                        
+                            <button type="submit">submit</button>
+                        </form>
+
+                    </div>
+                </div>-->
+            </div>
+            </div>
+
+           <div class="why-apex"></div>
+        </div>
+        
+        <div class="second-block">
+            <div class="box block-4">
+                <div></div>
+                <img src="{{url_for('static', filename='images/unsplash-1.webp')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="box block-5">
+                <div></div>
+                <img src="{{url_for('static', filename='images/reading.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+            <div class="box block-6">
+                <div></div>
+                <img src="{{url_for('static', filename='images/unsplash-4.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+        </div>
+
+        <div class="third-block">
+            <div class="caps block-7">
+                <img src="{{url_for('static', filename='images/invest.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="caps block-8">
+                <img src="{{url_for('static', filename='images/dollar.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="caps block-9">
+                <img src="{{url_for('static', filename='images/shake.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+        </div>
+
+        <div class="fourth-block">
+            <div class="dogs block-10">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+
+            <div class="dogs block-11">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+
+            <div class="dogs block-12">
+                <img src="{{url_for('static', filename='images/bank.jpg')}}" alt="">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+        </div>
+
+        <div class="fifth-block">
+            <div class="not">
+                <img src="{{url_for('static', filename='images/chart.jpg')}}" alt="">
+                <div class="choose block-14">
+                    <a href="">Read More Stories</a>
+                </div>
+            </div>
+        </div>
+
+        {% include 'footer.html' %}
+        <script src="{{url_for('static', filename='loan.js')}}"></script>
+    </body>
+</html>

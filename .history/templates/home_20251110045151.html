@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Home | Apex Microfinance</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='loan.css')}}">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='css/all.min.css')}}">
+    </head>
+
+    <body>
+        {% include 'header.html' %}
+        <div class="indent">
+        </div>
+        <div class="hero-section"></div>
+
+        <div class="below-hero">
+          
+            <div class="eligibility">
+                <div class="div-block">
+                <h2>Check Your Loan Eligibility</h2>
+
+                <div class="shapes">
+                    <div class="cylinder"></div>
+                    <div class="round"></div>
+                </div>
+                <p>It only takes a few seconds</p>
+
+                <div class="over-all">
+
+                    <form action="" id="loanform" class="eligibility-form" method="POST">
+                        <h3>Personal Information</h3>
+                        <label class="level" for="name">Full Name&nbsp;<span>*</span></label>
+                        <input type="text" class="type-area" name="name" placeholder="&nbsp;Enter your full name" required>
+
+                         <label class="level" for="name">Nationality&nbsp;<span>*</span></label>
+                        <input type="text" class="type-area" name="nationality" required>
+
+                        <label class="level" for="name">Country of Residence&nbsp;<span>*</span></label>
+                        <input type="text" class="type-area" name="country" required>
+
+                        
+                        <label class="level" for="">Email address&nbsp;<span>*</span></label>
+                        <input type="email" name="email" class="type-area" placeholder="&nbsp;Enter your email address" required>
+
+                        
+                        <div class="phone-wrapper">
+                            <label class="mobile" for="">Mobille&nbsp;<span>*</span></label>
+                            <select name="country-code" id="country">
+                                <option value="+234">+234</option>
+                                <option value="+91">+91</option>
+                                <option value="+1">+1</option>
+                            </select>
+                        </div>
+                        <input type="tel" name="phone" class="telephone" placeholder="&nbsp;Phone number" required>
+
+                        <div class="section">
+                            <h3>Loan Details</h3>
+                            <label for="">Loan Type</label>
+                            <select name="loan_type" id="" required>
+                                <option value="">select</option>
+                                <option value="">Personal</option>
+                                <option value="">Business</option>
+                                <option value="">SME</option>
+                                <option value="">Mortage</option>
+                                <option value="">Vehicle</option>
+                            </select>
+
+                            <label class="level" for="name">Purpose &nbsp;<span>*</span></label>
+                        <input type="text" class="type-area" name="nationality" required>
+
+                        </div>
+
+
+                    <div class="box-check">
+                        <label>
+                            <input class="tick" type="checkbox" required>
+                            I agree to <a href=""><strong>Terms and conditions</strong></a> that apply. 
+                                By continuing to use this eligibility checker you agree to our <a href=""><strong>Privacy Policy</strong></a> and that we may send you
+                                <br> information about our loans and special offers. You can unsubscribe
+                                <br> at any time.
+                        </label>
+                    </div>
+                        <button type="submit" href="">Next</button>
+                    </form>
+                </div>
+
+
+                <!--<div class="second-eligibility">
+                    <div class="div-block">
+                        <h2>Check Your Loan Eligibility</h2>
+
+                        <div class="shapes">
+                            <div class="cylinder"></div>
+                            <div class="round"></div>
+                        </div>
+                        <p>It only takes a few seconds</p>
+
+                        <form action="">
+                            <label class="fox" for="name">Name&nbsp;<span>*</span></label>
+                        <input type="text" class="type-area" name="name" placeholder="&nbsp;Enter your name" required>
+
+                        <label class="fox" for="">Email address&nbsp;<span>*</span></label>
+                        <input type="email" name="email" class="type-area" placeholder="&nbsp;Enter your email address" required>
+                        
+                         <label class="fox" for="">Email address&nbsp;<span>*</span></label>
+                        <input type="email" name="email" class="type-area" placeholder="&nbsp;Enter your email address" required>
+                        
+                            <button type="submit">submit</button>
+                        </form>
+
+                    </div>
+                </div>-->
+            </div>
+            </div>
+
+           <div class="why-apex"></div>
+        </div>
+        
+        <div class="second-block">
+            <div class="box block-4">
+                <div></div>
+                <img src="{{url_for('static', filename='images/unsplash-1.webp')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="box block-5">
+                <div></div>
+                <img src="{{url_for('static', filename='images/reading.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+            <div class="box block-6">
+                <div></div>
+                <img src="{{url_for('static', filename='images/unsplash-4.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+        </div>
+
+        <div class="third-block">
+            <div class="caps block-7">
+                <img src="{{url_for('static', filename='images/invest.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="caps block-8">
+                <img src="{{url_for('static', filename='images/dollar.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="caps block-9">
+                <img src="{{url_for('static', filename='images/shake.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+        </div>
+
+        <div class="fourth-block">
+            <div class="dogs block-10">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+
+            <div class="dogs block-11">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+
+            <div class="dogs block-12">
+                <img src="{{url_for('static', filename='images/bank.jpg')}}" alt="">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+        </div>
+
+        <div class="fifth-block">
+            <div class="not">
+                <img src="{{url_for('static', filename='images/chart.jpg')}}" alt="">
+                <div class="choose block-14">
+                    <a href="">Read More Stories</a>
+                </div>
+            </div>
+        </div>
+
+        {% include 'footer.html' %}
+        <script src="{{url_for('static', filename='loan.js')}}"></script>
+    </body>
+</html>

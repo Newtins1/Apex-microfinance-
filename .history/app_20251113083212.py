@@ -1,0 +1,46 @@
+from flask import Flask, render_template, request, redirect, url_for
+import mysql.connector
+
+app = Flask(__name__)
+
+db = mysql.connector.connect(
+
+    host="localhost",
+    user="root",
+    password="Jiggyman123$$$"
+)
+
+@app.route('/', methods=["GET", "POST"])
+def home():
+    if request.method == "post":
+        name = request.form.get('name')
+        date = request.form.get('dob')
+        country = request.form.get('country')
+
+    return render_template("home.html")
+
+@app.route('/about')
+def about():
+    return render_template('about.html')
+
+@app.route('/how')
+def how():
+    return render_template('how.html')
+
+@app.route('/resources')
+def resources():
+    return render_template('resources.html')
+
+@app.route('/loanproducts')
+def loanproducts():
+    return render_template('loanproducts.html')
+
+@app.route('/help')
+def help():
+    return render_template("help.html")
+
+@app.route('/personalloan')
+def personalloan():
+    return render_template("personalloan.html")
+if __name__ == "__main__":
+    app.run(debug=True, port=5320)

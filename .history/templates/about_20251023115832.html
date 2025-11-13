@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>About Us | Apex Microfinance</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='about.css')}}">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='loan.css')}}">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='css/all.min.css')}}">
+    </head>
+
+    <body>
+
+        {% include 'header.html' %}
+        <div class="about-block-1">
+            <img src="{{url_for('static', filename='images/burny.jpg')}}">
+            <div class="curve-2">
+                Your international<br> Loan partner
+            </div>
+            <p>A relentless commitment to end poverty.</p>
+        </div>
+        <div class="home-button">
+            <div class="for-home"><a href="{{url_for('home')}}">Home<i class="fa-solid fa-chevron-right"></i></a></div>
+            <div class="about-us-block">   
+                <h1>About US</h1>
+                <p>
+                    APEX Microfinance is redefining what lending looks like. With innovative technology and a commitment to transparency,<br>
+                    we make access to credit faster, smarter, and fairer.
+                    We combine data-driven insight with human understanding to deliver flexible<br>
+                    loan options for every need, personal, business, or beyond. The future of lending is here, and it’s built around you.
+                </p>
+            </div>
+        </div>
+
+        <div class="about-block-2">
+            <div class="standard">
+            </div>
+
+            <div class="years">
+                <div class="one-sixty">0 years</div>
+                <div class="serving">Serving clients in Africa</div>
+            </div>
+
+            <div class="years">
+                <div class="one-sixty">Over 0 million</div>
+                <div class="serving">Active clients</div>
+            </div>
+
+            <div class="years">
+                <div class="one-sixty" tar>0 current</div>
+                <div class="serving">in-country operations in sub-Saharan Africa</div>
+            </div>
+
+            <div class="years">
+                <div class="one-sixty">R0 trillion</div>
+                <div class="serving">Assets under management globally</div>
+            </div>
+        </div>
+
+        <div class="about-block-3">
+            <div class="our-values">
+                <p>Our Values</p>
+            </div>
+
+            <div class="client-focused">
+                <p>client-focused</p>
+                <img src="">
+                <p>
+                    We have built an award-winning culture that places our clients
+                     at the<br> centre of what we do. Our dedicated personal bankers 
+                     ensure the<br> service you receive is swift and tailored to your needs.
+                </p>
+            </div>
+        </div>
+
+        <div class="about-block-4">
+            <div class="right-business">
+                <p>The right business the right way</p>
+                <p>
+                    Our clients enjoy peace of mind from the highly regulated, well-governed
+                     jurisdictions we operate in. Internally, we are committed to values-based
+                      behaviours to ensure we do the right business the right way.
+                </p>
+                <a href="">Working With APEX Global</a>
+            </div>
+
+            <div class="banner"><img src=""></div>
+        </div>
+
+        <div class="about-block-4">
+            <div class="team-1"></div>
+            <div class="team-2"></div>
+            <div class="team-3"></div>
+            <div class="team-4"></div>
+        </div>
+
+        <div class="about-block-5">
+            <p>find out more</p>
+            <div class="identity-1">
+                <div class="inset">
+                    <p>Financial Results</p>
+                    <p>Download or view the finncial results for our Isle of Man and Jersey<br>
+                         banking operations
+                    </p>
+                    <a href="">VIEW FINANCIAL REPORTS</a>
+                </div>
+            </div>
+
+            <div class="identity-2">
+                <div class="inset">
+                    <p></p>
+                    <p></p>
+                    <a href=""></a>
+                </div>
+            </div>
+
+            <div class="identity-3">
+                <div class="inset">
+                    <p></p>
+                    <p></p>
+                    <a href=""></a>
+                </div>
+            </div>
+        </div>
+
+        {% include 'footer.html' %}
+        <script src="{{url_for('static', filename='loan.js')}}"></script>
+    </body>
+</html>

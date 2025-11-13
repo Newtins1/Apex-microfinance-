@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title></title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='loan.css')}}">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='css/all.min.css')}}">
+    </head>
+
+    <body>
+        <div class="top-hero">
+           <div class="logo">
+            <img class="burny" src="{{url_for('static', filename='images/burny.jpg')}}">
+            <span class="burnthenoise" style="font-size: 26px; margin-top: 3vh; left: 21.5vh;" >
+                Apex Microfinance<span style="font-size: 11px; margin-top: 2.07vh;">
+                    &copy;</span></span></span>
+           </div>
+             <button class="donate">DONATE</button>    
+             <div class="about-us">
+            <nav>
+                <ul>
+                    <li><a href="">Why APEX</a></li>
+                    <li><a href="">Our Work</a></li>
+                    <li><a href="">About APEX</a></li>
+                    <li><a href="" class="drop-down">Get Involved &#9660;</a>
+                        <ul>
+                            <li><a href="">Join the Circle of Hope</a></li>
+                            <li><a href="">Leadership Gifts</a></li>
+                            <li><a href="">Other Ways to Give</a></li>
+                            <li><a href="">Strategic Partnership</a></li>
+                            <li><a href="">Planned Giving</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        </div>
+
+        <div class="indent">
+            <div class="search-container">
+                    <i class="fa-solid fa-search"></i>
+            <div class="search-bar">
+                <form class="for-input" action="" method="get">
+
+                    <input class="first-input" type="text" name="search" 
+                placeholder="&nbsp; &nbsp; Search APEX..."
+                 style="height: 46px; font-size: 16px; border: none; margin-top: 2px;">
+
+                <button type="button" class="search-button">GO</button>
+                </form>
+            </div>
+            </div>
+        </div>
+        <div class="hero-section">
+            <div class="bureau">
+                <form action="" method="get">
+                    <div class="first-row">
+                        <button class="click-buttons" type="button">One-time</button>
+                        <button class="click-buttons" type="button">Monthly</button>
+                    </div>
+                    <div class="second-row">
+                        <div class="line-1">
+                            <button class="click-buttons" type="button">#40k</button>
+                            <button class="click-buttons" type="button">#30k</button>
+                            <button class="click-buttons" type="button">#20k</button>
+                        </div>
+                        <div class="line-2">
+                            <button class="click-buttons" type="button">#10k</button>
+                            <button class="click-buttons" type="button">#9,000</button>
+                            <button class="click-buttons" type="button">#8,000</button>
+                        </div>
+                    </div>
+                    <div class="third-row">
+                        <input type="text" class="click-buttons" id="input-button">
+                        <button class="click-buttons" id="donate-button" type="button">Donate Now</button>
+                    </div>
+                </form>
+                <div class="lower-sec">
+                    <p>Make a <a href="">Stock</a>, <a href="">IRA</a>,
+                         <a href="">DAF</a>, or <a href="">crypto</a> gift</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="below-hero">
+            <div class="block-1"></div>
+            <div class="block-2"></div>
+            <div class="block-3"></div>
+        </div>
+        <div class="second-block">
+            <div class="box block-4"></div>
+            <div class="box block-5"></div>
+            <div class="box block-6"></div>
+        </div>
+
+        <div class="third-block">
+                <div class="caps block-7"></div>
+                <div class="caps block-8"></div>
+                <div class="caps block-9"></div>
+        </div>
+
+        <div class="main-content-section"></div>
+        <div class="alternate-info-section"></div>
+        <div class="footer-section">
+            <div class="sub-footer">
+                <div class="form-sub">
+                    <form action="" method="Post">
+
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <script src="{{url_for('static', filename='loan.js')}}"></script>
+    </body>
+</html>

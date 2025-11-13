@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Home | Apex Microfinance</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='loan.css')}}">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='css/all.min.css')}}">
+    </head>
+
+    <body>
+        {% include 'header.html' %}
+        <div class="indent">
+        </div>
+        <div class="hero-section"></div>
+
+        <div class="below-hero">
+           <div class="div-block">
+            <div class="eligibility">
+                <form action="">
+
+                </form>
+            </div>
+           </div>
+
+           .why
+        </div>
+        
+        <div class="second-block">
+            <div class="box block-4">
+                <div></div>
+                <img src="{{url_for('static', filename='images/unsplash-1.webp')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="box block-5">
+                <div></div>
+                <img src="{{url_for('static', filename='images/reading.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+            <div class="box block-6">
+                <div></div>
+                <img src="{{url_for('static', filename='images/unsplash-4.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+        </div>
+
+        <div class="third-block">
+            <div class="caps block-7">
+                <img src="{{url_for('static', filename='images/invest.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="caps block-8">
+                <img src="{{url_for('static', filename='images/dollar.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="caps block-9">
+                <img src="{{url_for('static', filename='images/shake.jpg')}}" alt="">
+                <a href="">Learn More</a>
+            </div>
+        </div>
+
+        <div class="fourth-block">
+            <div class="dogs block-10">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+
+            <div class="dogs block-11">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+
+            <div class="dogs block-12">
+                <img src="{{url_for('static', filename='images/unsplash-2.jpg')}}" alt="">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+        </div>
+
+        <div class="fifth-block">
+            <div class="not">
+                <img src="{{url_for('static', filename='images/chart.jpg')}}" alt="">
+                <div class="choose block-14">
+                    <a href="">Read More Stories</a>
+                </div>
+            </div>
+        </div>
+
+        {% include 'footer.html' %}
+        <script src="{{url_for('static', filename='loan.js')}}"></script>
+    </body>
+</html>

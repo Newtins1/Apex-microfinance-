@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Apex Microfinance</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='loan.css')}}">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='css/all.min.css')}}">
+    </head>
+
+    <body>
+        {% include%}
+        <div class="indent">
+            <div class="search-container">
+                    <i class="fa-solid fa-search"></i>
+            <div class="search-bar">
+                <form class="for-input" action="" method="get">
+
+                    <input class="first-input" type="text" name="search" 
+                placeholder="&nbsp; &nbsp; Search APEX..."
+                 style="height: 46px; font-size: 16px; border: none; margin-top: 2px;">
+
+                <button type="button" class="search-button">GO</button>
+                </form>
+            </div>
+            </div>
+        </div>
+        <div class="hero-section">
+            <div class="bureau">
+                <form action="" method="get">
+                    <div class="first-row">
+                        <button class="click-buttons" type="button">One-time</button>
+                        <button class="click-buttons" type="button">Monthly</button>
+                    </div>
+                    <div class="second-row">
+                        <div class="line-1">
+                            <button class="click-buttons" type="button">#40k</button>
+                            <button class="click-buttons" type="button">#30k</button>
+                            <button class="click-buttons" type="button">#20k</button>
+                        </div>
+                        <div class="line-2">
+                            <button class="click-buttons" type="button">#10k</button>
+                            <button class="click-buttons" type="button">#9,000</button>
+                            <button class="click-buttons" type="button">#8,000</button>
+                        </div>
+                    </div>
+                    <div class="third-row">
+                        <input type="text" class="click-buttons" id="input-button">
+                        <button class="click-buttons" id="donate-button" type="button">Donate Now</button>
+                    </div>
+                </form>
+                <div class="lower-sec">
+                    <p>Make a <a href="">Stock</a>, <a href="">IRA</a>,
+                         <a href="">DAF</a>, or <a href="">crypto</a> gift</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="below-hero">
+            <div class="coded block-1"></div>
+            <div class="coded block-2"></div>
+            <div class="coded block-3"></div>
+        </div>
+        <div class="second-block">
+            <div class="box block-4">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="box block-5">
+                <a href="">Learn More</a>
+            </div>
+            <div class="box block-6">
+                <a href="">Learn More</a>
+            </div>
+        </div>
+
+        <div class="third-block">
+            <div class="caps block-7">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="caps block-8">
+                <a href="">Learn More</a>
+            </div>
+
+            <div class="caps block-9">
+                <a href="">Learn More</a>
+            </div>
+        </div>
+
+        <div class="fourth-block">
+            <div class="dogs block-10">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+
+            <div class="dogs block-11">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+
+            <div class="dogs block-12">
+                <a href="" class="dogs-link">Learn More</a>
+            </div>
+        </div>
+
+        <div class="fifth-block">
+            <div class="not">
+                <div class="choose block-13"></div>
+                <div class="choose block-14">
+                    <a href="">Read More Stories</a>
+                </div>
+            </div>
+        </div>
+
+        
+        <script src="{{url_for('static', filename='loan.js')}}"></script>
+    </body>
+</html>

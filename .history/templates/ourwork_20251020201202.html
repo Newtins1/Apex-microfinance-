@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Our Work | Apex Microfinance</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='our.css')}}">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='loan.css')}}">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='css/all.min.css')}}">
+    </head>
+
+    <body>
+        
+         {% include 'header.html' %}
+        <div class="ourwork-first-block">
+            <img src="">
+            <div class="community">
+                <p>Community solutions to<br> poverty—on a global scale.</p>
+                <p>APEX connects people with solutions to unleash their potential and thrive.</p>
+            </div>
+            <a href="">LEarn More</a>
+        </div>
+
+        <div class="body-notes">
+            <p>
+                Our clients around the world tell us they seek improved livelihoods, resilience against future shocks,
+                <br> and access to education for themselves and their children. FINCA is supporting their pathway out of 
+                <br>poverty through financial empowerment and impact investing.<br><br><br>  
+
+We enable small and micro-business owners and farmers with scarce resources to receive financing to grow their enterprises. Our partners provide education, healthcare, and other critical services for families on the margin. 
+
+As we’ve always known, investing in women is good business. FINCA empowers women—who are routinely denied opportunity—to access the resources they need to keep food on their tables, pay for their children’s education, and pursue their aspirations.</p>
+            <a href="">Get Involved</a>
+        </div>
+
+        {% include 'footer.html' %}
+
+        <script src="{{url_for('static', filename='loan.js')}}"></script>
+    </body>
+</html>

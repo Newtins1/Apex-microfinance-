@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>About Us | Apex Microfinance</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='about.css')}}">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='loan.css')}}">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='css/all.min.css')}}">
+    </head>
+
+    <body>
+
+        {% include 'header.html' %}
+        <div class="about-block-1">
+            <div class="first curve-1"><img src=""></div>
+            <div class="first curve-2"></div>
+        </div>
+        <div class="home-button">
+            <a href="">Home</a>
+        </div>
+        <div class="about-us-note">
+            <div class="head-note">
+                <h1>About US</h1>
+            </div>
+            <p>
+                Standard Bank Offshore is the partner of choice for individuals and businesses across 
+                Africa and<br> beyond<br> looking for seamless offshore banking solutions. From day-to-day 
+                banking to bespoke individual wealth and corporate solutions, we have you covered.
+            </p>
+        </div>
+
+        <div class="about-block-2">
+            <div class="standard">
+                <p>Standard Bank Group at a glance</p>
+            </div>
+
+            <div class="years">
+                <div class="one-sixty">160 years</div>
+                <div class="serving">Serving clients in Africa</div>
+            </div>
+
+            <div class="years">
+                <div class="one-sixty">Over 15 million</div>
+                <div class="serving">Active clients</div>
+            </div>
+
+            <div class="years">
+                <div class="one-sixty">20 current</div>
+                <div class="serving">in-country operations in sub-Saharan Africa</div>
+            </div>
+
+            <div class="years">
+                <div class="one-sixty">R1.4 trillion</div>
+                <div class="serving">Assets under management globally</div>
+            </div>
+        </div>
+
+        <div class="about-block-3">
+            <div class="our-values">
+                <p>Our Values</p>
+            </div>
+
+            <div class="client-focused">
+                <p>client-focused</p>
+                <img src="">
+                <p>
+                    We have built an award-winning culture that places our clients
+                     at the<br> centre of what we do. Our dedicated personal bankers 
+                     ensure the<br> service you receive is swift and tailored to your needs.
+                </p>
+            </div>
+        </div>
+
+        <div class="about-block-4">
+            
+        </div>
+
+        {% include 'footer.html' %}
+        <script src="{{url_for('static', filename='loan.js')}}"></script>
+    </body>
+</html>

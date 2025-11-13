@@ -1,0 +1,8 @@
+.about-block-1 {
+    width: 100%;
+    height: 500px;
+    background: linear-gradient(rgb(228, 62, 12, 0.3)), url(images/burny.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}

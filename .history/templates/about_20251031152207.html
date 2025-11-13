@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>About Us | Apex Microfinance</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='about.css')}}">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='loan.css')}}">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='css/all.min.css')}}">
+    </head>
+
+    <body>
+
+        {% include 'header.html' %}
+
+        <div class="about-background">
+
+        <div class="about-block-1">
+            <img src="{{url_for('static', filename='images/burny.jpg')}}">
+            <div class="curve-2">
+                Your international<br> Loan partner
+            </div>
+            <p>A relentless commitment to end poverty.</p>
+        </div>
+        <div class="home-button">
+            <div class="for-home"><a href="{{url_for('home')}}">Home<i class="fa-solid fa-chevron-right"></i></a></div>
+            <div class="about-us-block">   
+                <h1>About US</h1>
+                <p>
+                    APEX Microfinance is redefining what lending looks like. With innovative technology and a commitment to transparency,<br>
+                    we make access to credit faster, smarter, and fairer.
+                    We combine data-driven insight with human understanding to deliver flexible<br>
+                    loan options for every need, personal, business, or beyond. The future of lending is here, and it’s built around you.
+                </p>
+            </div>
+        </div>
+
+        <div class="about-block-2">
+            <div class="track-record">
+                Our Track Record
+            </div>
+
+            <div class="years five">
+                <div class="one-sixty" style="font-size: 40px;" data-target="160">5+ years</div>
+                <div class="serving">supporting <br>
+                    entrepreneurs and families</div>
+            </div>
+
+            <div class="years reached">
+                <div class="one-sixty" style="font-size: 40px;" data-target="15">7 M</div>
+                <div class="serving" style="font-size: 20px;">People reached every year</div>
+            </div>
+
+            <div class="years approved">
+                <div class="one-sixty" style="font-size: 40px;" data-target="20">Over 12,000</div>
+                <div class="serving" style="font-size: 20px;">Loans approved</div>
+            </div>
+
+            <div class="years speed">
+                <div class="one-sixty" style="font-size: 40px;" data-target="1.4">Speed</div>
+                <div class="serving" style="font-size: 20px;"  >24-hour loan evaluation</div>
+            </div>
+        </div>
+
+        <div class="about-block-3">
+            <div class="our-values">
+                <p>Setting the standard in transparency and accountability.</p>
+            </div>
+
+            <div class="client focused-1"></div>
+            <div class="client focused-2"></div>
+            <div class="client focused-3"></div>
+        </div>
+
+        <div class="about-block-4">
+            <div class="right-business">
+                <p>The right business the right way</p>
+                <p>
+                    Our clients enjoy peace of mind from the highly regulated, well-governed
+                     jurisdictions we operate in. Internally, we are committed to values-based
+                      behaviours to ensure we do the right business the right way.
+                </p>
+                <a href="">Working With APEX Global</a>
+            </div>
+
+            <div class="banner"><img src=""></div>
+        </div>
+
+        <div class="about-block-4">
+            <div class="team-1"></div>
+            <div class="team-2"></div>
+            <div class="team-3"></div>
+            <div class="team-4"></div>
+        </div>
+
+        <div class="about-block-5">
+            <p>find out more</p>
+            <div class="identity-1">
+                <div class="inset">
+                    <p>Financial Results</p>
+                    <p>Download or view the finncial results for our Isle of Man and Jersey<br>
+                         banking operations
+                    </p>
+                    <a href="">VIEW FINANCIAL REPORTS</a>
+                </div>
+            </div>
+
+            <div class="identity-2">
+                <div class="inset">
+                    <p></p>
+                    <p></p>
+                    <a href=""></a>
+                </div>
+            </div>
+
+            <div class="identity-3">
+                <div class="inset">
+                    <p></p>
+                    <p></p>
+                    <a href=""></a>
+                </div>
+            </div>
+        </div>
+        </div>
+
+        {% include 'footer.html' %}
+        <script src="{{url_for('static', filename='loan.js')}}"></script>
+    </body>
+</html>

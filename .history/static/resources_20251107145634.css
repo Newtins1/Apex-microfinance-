@@ -1,0 +1,323 @@
+
+
+/*=======================HERO=======AND=====BUREAU=========SECTION=======*/
+
+.alchemist-section {
+    background-image: linear-gradient(rgba(17, 17, 17, 0.25)), url(images/woman.jpg);
+    width: 100%;
+    height: 600px;
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: 70% 70% ;
+   filter: contrast(120%) brightness(120%) saturate(130%);
+   box-shadow: 0px 3px 12px rgba(17, 17, 17, 0.4);
+}
+
+
+/*================CLOSING============HERO===========AND=====BUREAU==========SECTION=========*/
+
+/*====SECOND==========BLOCK====SECTION=========*/
+.assistant-block {
+    position: relative;
+    width: 100%;
+    height: 1100px;
+    filter: contrast(120%) brightness(100%) saturate(120%);
+}
+
+.assist {
+    position: absolute;
+    box-shadow: 0px 3px 12px rgba(7, 7, 7, 0.7);
+    border-radius: 3px;
+    transition: transform 0.4s ease, box-shadow 0.25s ease;
+    overflow: hidden;
+}
+.assist div {
+    width: 40%;
+    height: 250px;
+    background: rgba(150, 148, 148, 0.25);
+    position: absolute;
+    left: 56vw;
+}
+.assist img {
+    width: 61%;
+    position: absolute;
+}
+.calm-4 {
+    width: 93%;
+    height: 250px;
+    left: 6.9vh;
+    top: 45vh;
+}
+.calm-4:hover {
+    box-shadow: 0px 3px 15px #443d3d;
+    transform: translateY(-15px);
+}
+
+.calm-5 {
+    width: 93%;
+    height: 250px;
+    left: 6.9vh;
+    top: 87vh;
+}
+.calm-5:hover {
+    box-shadow: 0px 3px 15px #443d3d;
+    transform: translateY(-15px);
+}
+
+.calm-6 {
+    width: 93%;
+    height: 250px;
+    left: 6.9vh;
+    top: 129vh;
+}
+.calm-6:hover {
+    box-shadow: 0px 3px 15px #443d3d;
+    transform: translateY(-15px);
+}
+/*=====END==============OF===========SECOND========BLOCK========2=======*/
+
+/*=======THIRD=========BLOCK========SECTION=============================*/
+.creation-block {
+    position: relative;
+    width: 100%;
+    height: 800px;
+    background-color: rgba(150, 148, 148, 0.25);
+    filter: contrast(120%) brightness(100%) saturate(120%);
+}
+
+.demi {
+    position: absolute;
+    box-shadow: 0px 3px 12px rgba(8, 8, 8, 0.7);
+    top: 36vh;
+    height: 550px;
+    width: 25%;
+    margin-left: -2vw;
+    overflow: hidden;
+    background: #fff;
+    transition: transform 0.4s ease, box-shadow 0.25s ease-out;
+}
+.man img {
+    width: 100%;
+    position: absolute;
+}
+
+.block-7 {
+    left: 39vw;
+    border: 2px solid #15da0e;
+}
+
+.block-8 {
+    left: 12vw;
+    border: 2px solid #b91515;
+}
+.block-8:hover, .block-9:hover, .block-7:hover {
+    box-shadow: 0px 3px 15px #443d3d;
+    transform: translateY(-20px);
+}
+
+.block-9 {
+    left: 66vw;
+    border: 2px solid #eb11c6;
+}
+
+/*=========END=============OF========THIRD==========BLOCK==========SECTION=======*/
+
+/*==========FOURTH============BLOCK================SECTION=========*/
+.fourth-block {
+    position: relative;
+    width: 100%;
+    height: 1120px;
+    background: #fff;
+    filter: contrast(120%) brightness(100%) saturate(120%);
+}
+
+.dogs {
+    position: absolute;
+    box-shadow: 0px 3px 20px rgb(20, 20, 20, 0.7);
+    transition: transform 0.4s ease-out, box-shadow 0.25s ease-out;
+}
+
+.block-10 {
+     width: 45%;
+    height: 320px;
+    left: 8vh;
+    top: 50vh;
+    border: 2px solid #eb11c6;
+}
+
+.block-11 {
+     width: 45%;
+    height: 320px;
+    left: 50.5vw;
+    top: 50vh;
+    border: 2px solid #090a09;
+}
+
+.block-12 {
+     width: 92%;
+    height: 440px;
+    left: 8vh;
+    top: 103vh;
+    overflow: hidden;
+    background: linear-gradient(rgba(245, 50, 219, 0.7));
+}
+.block-12 img {
+    position: absolute;
+    width: 100%;
+    top: -20vh;
+    opacity: 0.8;
+    filter: contrast(125%);
+}
+
+.block-10:hover, .block-11:hover, .block-12:hover {
+    box-shadow: 0px 3px 15px #443d3d;
+    transform: translateY(-12px);
+}
+
+.second-block a {
+    width: 120px;
+    height: 30px;
+    background-color: #0e0d0d;
+    text-decoration: none;
+    text-align: center;
+    padding-top: 9px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 80%;
+    margin-top: 150px;
+    position: absolute;
+        border-radius: 5px;
+        color: #fff;
+        transition: transform 0.3s ease, box-shadow 0.25s ease;
+}
+.second-block a:hover {
+    transform: translateY(-12px);
+    box-shadow: 0px 3px 15px #443d3d;
+    background: rgb(250, 12, 12);
+}
+
+
+.third-block a {
+    width: 130px;
+    height: 30px;
+    background-color: #050505;
+    text-decoration: none;
+    text-align: center;
+    padding-top: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 29%;
+    margin-top: 450px;
+    color: #fff;
+    position: absolute;
+    transition: transform 0.3s ease, box-shadow 0.25s ease;
+}
+.third-block a:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 3px 15px #443d3d;
+    background: rgb(250, 12, 12);
+}
+.fourth-block a {
+     width: 200px;
+    height: 40px;
+    background-color: #050505;
+    text-decoration: none;
+    text-align: center;
+    padding-top: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    margin-left: 33%;
+    margin-top: 200px;
+    position: absolute;
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.25s ease;
+}
+.fourth-block a:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 3px 15px #443d3d;
+    background: rgb(250, 12, 12);
+}
+.fourth-block .block-12 a {
+    color: #b91515;
+    margin-left: 42%;
+    background: #000;
+    margin-top: 300px;
+}
+.fourth-block .block-12 a:hover {
+    background: #000;
+     box-shadow: 0px 3px 15px #443d3d;
+     background: rgb(250, 12, 12);
+     color: #fff;
+}
+
+/*===END=====OF=============FOURTH========BLOCK========SECTION==========*/
+
+/*========FIFTH=============BLOCK============SECTION===============*/
+.fifth-block {
+    position: relative;
+    width: 100%;
+    height: 750px;
+    background-color: #dfdbdb;
+    filter: contrast(130%) brightness(100%) saturate(130%);
+}
+
+.not {
+    position: relative;
+    width: 88%;
+    height: 550px;
+    top: 29vh;
+    left: 5.9vw;
+    overflow: hidden;
+    transition: transform 0.4s ease-out, box-shadow 0.25s ease-out;
+}
+.not img {
+    position: absolute;
+    width: 60%;
+    height: 85vh;
+}
+
+.not:hover {
+    box-shadow: 0px 3px 15px #443d3d;
+    transform: translateY(-15px);
+}
+
+.choose {
+    position: absolute;
+    box-shadow: 0px 3px 12px rgb(207, 204, 204);
+}
+
+
+
+.block-14 {
+      width: 39.9%;
+    height: 84.8vh;
+    left: 52.1vw;
+    background-color: #fff;
+    border: 0.5px solid#000;
+}
+
+.fifth-block a {
+    color: #fff;
+    text-decoration: none;
+    width: 220px;
+    padding: 15px;
+    padding-bottom: 17px;
+    border-radius: 3px;
+    background: #000;
+    text-align: center;
+    margin-top: 450px;
+    margin-left: 80px;
+    position: absolute;
+
+}
+.fifth-block a:hover {
+    transform: scale(1.03);
+    transition: 0.5s;
+    background: rgb(250, 12, 12);
+}
+
+/*=========END======OF=========FIFTH=========BLOCK=============*/
+
+
+
+html, body {
+    overflow-x: hidden;
+}

@@ -1,0 +1,46 @@
+
+<div class="top-hero">
+
+    <div class="logo">
+                    <img class="burny" src="{{url_for('static', filename='images/burny.jpg')}}">
+                    <span class="burnthenoise" style="font-size: 26px; margin-top: 3vh; left: 21.5vh;" >
+                        Apex Microfinance<span style="font-size: 11px; margin-top: 2.07vh;">
+                            &copy;</span></span></span>
+    </div>
+                    <button class="donate">Apply</button>    
+
+        <div class="default-layer">
+            <div class="search-container">
+                            <i class="fa-solid fa-search"></i>
+                    <div class="search-bar">
+                        <form class="for-input" action="" method="get">
+
+                            <input class="first-input" type="text" name="search" 
+                        placeholder="&nbsp; &nbsp; Search APEX..."
+                        style="height: 46px; font-size: 16px; border: none; margin-top: 2px;">
+
+                        <button type="button" class="search-button">GO</button>
+                        </form>
+                    </div>
+            </div>
+
+                    <div class="about-us">
+                    <nav>
+                        <ul>
+                            <li><a href="{{ url_for('about') }}">About-Us</a></li>
+                            <li class="drop-down"><a href="{{ url_for('getinvolved') }}">Loan Products &#9660;</a>
+                                <ul>
+                                    <li><a href="{{url_for('static', filename='personal-loan.html')}}">Personal Loans</a></li>
+                                    <li><a href="">Business/SME Loans</a></li>
+                                    <li><a href="">Diaspora Loans</a></li>
+                                    <li><a href="">Cross-border Financing</a></li>
+                                </ul>
+                            </li>
+                             <li><a href="{{ url_for('whyapex') }}">Resources</a></li>
+                            <li><a href="{{ url_for('ourwork')}}">How it Works</a></li>
+                            <li><a href="{{ url_for('help') }}">Help</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>

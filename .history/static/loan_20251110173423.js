@@ -1,0 +1,42 @@
+const top_hero = document.querySelector('.top-hero');
+const default_layer= document.querySelector('.default-layer');
+let lastscroll = 0;
+
+window.addEventListener('scroll', function() {
+    const currentscroll = window.scrollY;
+
+    if (currentscroll > 110) {
+        top_hero.classList.add('show');
+        default_layer.classList.add("hide")
+    }
+    else {
+        top_hero.classList.remove('show');
+        default_layer.classList.remove("hide")
+        top_hero.classList.remove('scroll-up');
+    }
+
+    if (currentscroll > lastscroll && currentscroll > 110) {
+        default_layer.classList.add('hide');
+        top_hero.classList.remove('scroll-up');
+    }
+    else if (currentscroll < lastscroll && currentscroll > 110) {
+        default_layer.classList.remove('hide');
+        top_hero.classList.add('scroll-up');
+    };
+    lastscroll = currentscroll;
+});
+
+const eligibility_form = document.querySelector('.eligibility-form');
+const phase_one = document.querySelector('.phase-1');
+const phase_two = document.querySelector('phase-2');
+
+function nextphase() {
+    phase_one.style
+}
+
+addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Your eligibility has been submitted successfully");
+    this.reset();
+});
+

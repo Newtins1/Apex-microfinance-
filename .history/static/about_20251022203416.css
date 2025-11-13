@@ -1,0 +1,14 @@
+.about-block-1 {
+    width: 100%;
+    height: 500px;
+    background: linear-gradient(rgb(228, 62, 12, 0.3));
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment:fixed;
+    position: relative;
+    overflow: ;
+}
+.about-block-1 img {
+
+}
